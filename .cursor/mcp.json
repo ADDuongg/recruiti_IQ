@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "memory": {
+      "command": "mcp-server-memory",
+      "env": {
+        "MEMORY_FILE_PATH": "/Users/duongnv/Desktop/phx-project/recruitiIQ/recruitiiq-api/.cursor/memory.jsonl"
+      }
+    },
+    "postgres": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://postgres:postgres@127.0.0.1:5555/recruitiiq"
+      ]
+    }
+  }
+}
